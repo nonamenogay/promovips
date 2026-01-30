@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área VIP | Conteúdo Liberado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: 
+                linear-gradient(rgba(7, 10, 25, 0.8), rgba(7, 10, 25, 0.9)), 
+                url('https://i.imgur.com/vSaCY0L.jpeg') no-repeat center center fixed;
+            background-size: cover;
+            color: #f1f5f9;
+        }
+        .glass-header {
+            background: rgba(10, 15, 35, 0.8);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+        }
+        .content-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(59, 130, 246, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .content-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(59, 130, 246, 0.4);
+        }
+        video {
+            width: 100%;
+            border-radius: 12px;
+            background: #000;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-10">
+
+    <header class="glass-header sticky top-0 z-50 p-4 mb-8">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="font-[Orbitron] text-xl font-bold tracking-widest text-blue-400">VIP ELITE</h1>
+            <div class="flex items-center gap-2">
+                <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                <span class="text-[10px] uppercase font-bold text-slate-400">Acesso Ativo</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4">
+        <div class="mb-10 text-center">
+            <h2 class="text-3xl font-bold text-white mb-2">Bem-vindo à Área Exclusiva</h2>
+            <p class="text-slate-400 text-sm">Aproveite todo o conteúdo premium abaixo sem anúncios.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="content-card rounded-2xl overflow-hidden p-3">
+                <video controls poster="LINK_DE_UMA_IMAGEM_DE_CAPA">
+                    <source src="LINK_DIRETO_DO_SEU_VIDEO.mp4" type="video/mp4">
+                    Seu navegador não suporta vídeos.
+                </video>
+                <div class="p-3">
+                    <h3 class="text-white font-semibold text-sm">Vídeo Premium #01</h3>
+                    <p class="text-[10px] text-blue-400 mt-1 uppercase">Qualidade 4K</p>
+                </div>
+            </div>
+
+            <div class="content-card rounded-2xl overflow-hidden p-3">
+                <img src="https://i.imgur.com/vSaCY0L.jpeg" class="w-full h-48 object-cover rounded-xl mb-3" alt="Foto VIP">
+                <div class="p-3">
+                    <h3 class="text-white font-semibold text-sm">Ensaio Exclusivo #01</h3>
+                    <p class="text-[10px] text-blue-400 mt-1 uppercase">Alta Resolução</p>
+                </div>
+            </div>
+
+            <div class="content-card rounded-2xl overflow-hidden p-3">
+                <video controls>
+                    <source src="OUTRO_LINK_DE_VIDEO.mp4" type="video/mp4">
+                </video>
+                <div class="p-3">
+                    <h3 class="text-white font-semibold text-sm">Vídeo Premium #02</h3>
+                    <p class="text-[10px] text-blue-400 mt-1 uppercase">Bastidores</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="mt-20 text-center text-slate-600 text-[10px] uppercase tracking-widest">
+        &copy; 2026 VIP ELITE - Todos os direitos reservados
+    </footer>
+
+</body>
+</html>
